@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service | Velqora Time &amp; Date Hub</title>
+    <meta name="description" content="Read the Terms of Service for Velqora Info, including disclaimers for astronomical Islamic dates and planning calculators.">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://velqorainfo.vercel.app/terms.html">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta name="google-site-verification" content="IRHRfLiihyHKPN-Lox4a3GaeW7s5J2oLbB11uaEJkJ8" />
+    <meta name="theme-color" content="#0b2545">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://velqorainfo.vercel.app/terms.html">
+    <meta property="og:title" content="Terms of Service | Velqora Time &amp; Date Hub">
+    <meta property="og:description" content="Read the Terms of Service for Velqora Info, including disclaimers for astronomical Islamic dates and planning calculators.">
+    <meta property="og:site_name" content="Velqora Time & Date Hub">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Terms of Service | Velqora Time &amp; Date Hub">
+    <meta name="twitter:description" content="Read the Terms of Service for Velqora Info, including disclaimers for astronomical Islamic dates and planning calculators.">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/styles.css?v=20261215">
+
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+            {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://velqorainfo.vercel.app/"
+            },
+            {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Terms of Service",
+                  "item": "https://velqorainfo.vercel.app/terms.html"
+            }
+      ]
+}
+    </script>
+</head>
+<body>
+    <!-- 1. Top Utility Header -->
+    <header class="portal-header-top">
+        <div class="container header-top-inner">
+            <div class="header-top-left">
+                <span class="header-top-tagline"><i class="fa-solid fa-globe"></i> World's Dedicated Time, Date &amp; Islamic Countdown Portal</span>
+            </div>
+            <div class="header-top-right">
+                <div class="top-time-indicator" id="top-live-clock">
+                    <span class="live-dot"></span>
+                    <span id="top-clock-city">Karachi</span>: <span id="top-clock-digits">--:--:--</span>
+                </div>
+                <button class="header-top-btn" id="btn-toggle-timeformat" title="Switch 12h/24h"><i class="fa-solid fa-clock-rotate-left"></i> <span id="timeformat-label">12H</span></button>
+                <button class="header-top-btn" id="btn-toggle-theme" title="Switch Dark/Light Theme"><i class="fa-solid fa-moon"></i> Theme</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Main Portal Brand Bar -->
+    <div class="portal-brand-bar">
+        <div class="container brand-bar-inner">
+            <a href="/" class="brand-logo-area">
+                <div class="brand-logo-icon">
+                    <i class="fa-solid fa-hourglass-start"></i>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">VELQORA<span>INFO</span></span>
+                    <p>PRECISION TIME &bull; DATE &bull; COUNTDOWN HUB</p>
+                </div>
+            </a>
+
+            <form class="header-search-form" onsubmit="event.preventDefault(); handleGlobalSearch();">
+                <input type="text" id="global-search-input" placeholder="Search 16 tools, world cities, or calculators..." autocomplete="off">
+                <button type="submit" title="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 3. Navigation Bar -->
+    <nav class="portal-nav-bar" aria-label="Primary Tool Navigation">
+        <div class="container nav-inner">
+            <a href="/" class="nav-sticky-logo" style="display:inline-flex; align-items:center; gap:0.5rem; color:#ffffff; font-weight:800; font-size:1.1rem; text-decoration:none; margin-right:1rem; white-space:nowrap;">
+                <i class="fa-solid fa-hourglass-start" style="color:#38bdf8;"></i> VELQORA
+            </a>
+            <ul class="nav-links-list">
+                <li><a href="/" class="nav-item-btn"><i class="fa-solid fa-grid-2"></i> All 16 Tools</a></li>
+                <li><a href="world-clock.html" class="nav-item-btn"><i class="fa-solid fa-earth-americas"></i> World Clock</a></li>
+                <li><a href="timezone-converter.html" class="nav-item-btn"><i class="fa-solid fa-shuffle"></i> Time Converter</a></li>
+                <li><a href="date-duration.html" class="nav-item-btn"><i class="fa-solid fa-calendar-days"></i> Date Duration</a></li>
+                <li><a href="age-calculator.html" class="nav-item-btn"><i class="fa-solid fa-cake-candles"></i> Age Calculator</a></li>
+                <li><a href="stopwatch.html" class="nav-item-btn"><i class="fa-solid fa-stopwatch"></i> Stopwatch</a></li>
+                <li><a href="ramadan-countdown.html" class="nav-item-btn"><i class="fa-solid fa-moon"></i> Ramadan 1448</a></li>
+                <li><a href="eid-ul-fitr-countdown.html" class="nav-item-btn"><i class="fa-solid fa-star-and-crescent"></i> Eid ul-Fitr</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 4. World Clock Live Ticker Strip -->
+    <section class="world-clock-strip" aria-label="Live World Clock Strip">
+        <div class="container">
+            <div class="strip-header">
+                <span><i class="fa-solid fa-bolt"></i> Live World Clocks (Real-Time)</span>
+                <span id="strip-sync-status"><i class="fa-solid fa-check-circle" style="color:#10b981;"></i> Synchronized</span>
+            </div>
+            <div class="world-clock-cards-scroll" id="world-clock-ticker"></div>
+        </div>
+    </section>
+
+    <main style="padding: 1.5rem 0 3.5rem 0; flex:1;">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <a href="/"><i class="fa-solid fa-house"></i> Home</a>
+                <span class="breadcrumb-sep">/</span>
+                <strong>Terms of Service</strong>
+            </nav>
+
+            <article class="static-page-card">
+                <h1>Terms of Service</h1>
+
+                <p><em>Last Updated: December 15, 2026</em></p>
+                <p>By accessing and using <strong>Velqora Info</strong> (<code>https://velqorainfo.vercel.app</code>), you agree to the following Terms of Service.</p>
+                <h2>1. Free Informational Use</h2>
+                <p>All world clocks, time zone converters, calculators, and countdown timers are provided free of charge for personal, educational, and business planning purposes on an "as-is" basis.</p>
+                <h2>2. Accuracy &amp; Lunar Sighting Disclaimers</h2>
+                <p>While we use standardized IANA time zone rules and high-resolution browser timers, device clock accuracy depends on your operating system's time synchronization. Islamic calendar dates (Ramadan, Eid ul-Fitr, Eid ul-Adha, and Hajj) are astronomical projections and remain subject to official Ruet-e-Hilal or national crescent moon sighting announcements.</p>
+                <h2>3. Philosophical &amp; Planning Tools</h2>
+                <p>The <a href="life-countdown.html">Life Perspective Calculator</a> and <a href="retirement-countdown.html">Retirement Countdown</a> are purely mathematical planning and reflection tools and do not constitute medical, actuarial, or financial advice.</p>
+                <h2>4. Contact</h2>
+                <p>For inquiries regarding these terms, write to <a href="mailto:misterjojo215@gmail.com">misterjojo215@gmail.com</a>.</p>
+    
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="portal-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h4>VELQORA TIME &amp; DATE</h4>
+                    <p>Velqora Info (https://velqorainfo.vercel.app) is an online precision timekeeping authority offering world clocks, instant time zone conversion, calendar calculations, and real-time event countdowns optimized for global users and Islamic lunar observances.</p>
+                    <p><i class="fa-solid fa-shield-check" style="color:#38bdf8;"></i> 100% Client-Side Engine &bull; Zero Server Latency &bull; Privacy-First</p>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Top Calculators</h5>
+                    <ul>
+                        <li><a href="world-clock.html">World Clock</a></li>
+                        <li><a href="timezone-converter.html">Time Zone Converter</a></li>
+                        <li><a href="date-duration.html">Date Duration Calculator</a></li>
+                        <li><a href="age-calculator.html">Exact Age Calculator</a></li>
+                        <li><a href="stopwatch.html">Online Stopwatch</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Islamic &amp; Countdowns</h5>
+                    <ul>
+                        <li><a href="ramadan-countdown.html">Ramadan Countdown</a></li>
+                        <li><a href="eid-ul-fitr-countdown.html">Eid ul-Fitr Countdown</a></li>
+                        <li><a href="eid-ul-adha-countdown.html">Eid ul-Adha Countdown</a></li>
+                        <li><a href="hajj-countdown.html">Hajj Pilgrimage Timer</a></li>
+                        <li><a href="new-year-countdown.html">New Year 2027 Countdown</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Information &amp; Legal</h5>
+                    <ul>
+                        <li><a href="about.html">About Velqora</a></li>
+                        <li><a href="contact.html">Contact &amp; Feedback</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom-directory" style="border-top: 1px solid rgba(255,255,255,0.08); padding: 24px 0; margin-top: 24px; text-align: left;">
+                <h4 style="color: #60a5fa; font-size: 0.9rem; margin-bottom: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">All 16 Precision Online Time &amp; Date Tools:</h4>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 0.86rem;">
+                <a href="world-clock.html" style="color: #cbd5e1; text-decoration: none;">World Clock</a> &bull;
+                <a href="timezone-converter.html" style="color: #cbd5e1; text-decoration: none;">Time Converter</a> &bull;
+                <a href="date-duration.html" style="color: #cbd5e1; text-decoration: none;">Date Duration</a> &bull;
+                <a href="age-calculator.html" style="color: #cbd5e1; text-decoration: none;">Age Calculator</a> &bull;
+                <a href="stopwatch.html" style="color: #cbd5e1; text-decoration: none;">Stopwatch</a> &bull;
+                <a href="ramadan-countdown.html" style="color: #cbd5e1; text-decoration: none;">Ramadan 1448</a> &bull;
+                <a href="eid-ul-fitr-countdown.html" style="color: #cbd5e1; text-decoration: none;">Eid ul-Fitr</a> &bull;
+                <a href="eid-ul-adha-countdown.html" style="color: #cbd5e1; text-decoration: none;">Eid ul-Adha</a> &bull;
+                <a href="hajj-countdown.html" style="color: #cbd5e1; text-decoration: none;">Hajj Timer</a> &bull;
+                <a href="new-year-countdown.html" style="color: #cbd5e1; text-decoration: none;">New Year 2027</a> &bull;
+                <a href="birthday-countdown.html" style="color: #cbd5e1; text-decoration: none;">Birthday Timer</a> &bull;
+                <a href="payday-countdown.html" style="color: #cbd5e1; text-decoration: none;">Payday Tracker</a> &bull;
+                <a href="retirement-countdown.html" style="color: #cbd5e1; text-decoration: none;">Retirement</a> &bull;
+                <a href="weekend-countdown.html" style="color: #cbd5e1; text-decoration: none;">Weekend Timer</a> &bull;
+                <a href="life-countdown.html" style="color: #cbd5e1; text-decoration: none;">Life Perspective</a> &bull;
+                <a href="custom-event-countdown.html" style="color: #cbd5e1; text-decoration: none;">Custom Event</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026-2027 Velqora Info. All Rights Reserved.</span>
+                <span>Contact: <a href="mailto:misterjojo215@gmail.com" style="color:#94a3b8;">misterjojo215@gmail.com</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast-msg"><i class="fa-solid fa-circle-info"></i> <span id="toast-text">Message</span></div>
+
+    <!-- Canvas Confetti -->
+    <canvas id="confetti-canvas" style="position:fixed; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:99999; display:none;"></canvas>
+
+    <script src="/app.js?v=20261215"></script>
+</body>
+</html>
